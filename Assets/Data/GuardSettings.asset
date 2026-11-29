@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf2332dffd891004db079acca30b4678, type: 3}
+  m_Name: GuardSettings
+  m_EditorClassIdentifier: TilemapLevel::GuardSettings
+  patrolSpeed: 1.7
+  suspiciousSpeed: 2.3
+  chaseSpeed: 3.1
+  secondsInEveryRoom: 1.5
+  viewDistance: 6
+  viewAngle: 70
+  secondsLookingAround: 3
+  lookAroundTurnSpeed: 110
+  secondsUntilGivingUp: 2.5
+  secondsBetweenPathSearches: 0.3
+  catchDistance: 0.75
+  secondsBlindAfterCatch: 2.5
+  patrolColor: {r: 1, g: 0.93, b: 0.75, a: 1}
+  suspiciousColor: {r: 1, g: 0.8, b: 0.3, a: 1}
+  chaseColor: {r: 1, g: 0.35, b: 0.25, a: 1}
