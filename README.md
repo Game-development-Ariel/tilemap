@@ -12,7 +12,8 @@
 | **מציאת מסלול** | השומר הולך בדרך הקצרה ביותר (BFS) לחדר הבא, למקום שממנו שמע רעש, ואל הגיבור. אותו חיפוש גם קובע איפה המים | [PathFinder.cs](Assets/Scripts/Map/PathFinder.cs#L21) |
 | **מכונת מצבים** | לשומר שלושה מצבים: מסייר, חושד, רודף | [StateMachine.cs](Assets/Scripts/Guard/StateMachine.cs#L39), [GuardBrain.cs](Assets/Scripts/Guard/GuardBrain.cs#L44) |
 
-* **לשחק:** (הקישור לאיץ' ייכנס כאן אחרי ההעלאה)
+* **לשחק:** https://game-dev-ariel.itch.io/ex6-tilemap
+* המשחק האמיתי (חלק א) בדפדפן: https://game-dev-ariel.itch.io/ex6-light-in-the-tunnel
 * המאגר של המשחק האמיתי (חלק א): [Game-development-Ariel/ex6](https://github.com/Game-development-Ariel/ex6)
 
 ## איך משחקים
