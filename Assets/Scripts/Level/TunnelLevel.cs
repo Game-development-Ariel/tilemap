@@ -7,6 +7,9 @@ using UnityEngine;
 /// </summary>
 public class TunnelLevel : MonoBehaviour
 {
+    // A level needs two rooms at least: the hero's cell, and one more room for the water.
+    private const int MinRoomsForLevel = 2;
+
     [SerializeField] private TunnelGenerationSettings settings;
 
     [Tooltip("The grid of the tilemaps. It gives the world position of a cell")]
@@ -40,7 +43,7 @@ public class TunnelLevel : MonoBehaviour
         Seed = seed;
         Map = TunnelMapGenerator.Generate(settings, Seed);
         // A level needs the hero's cell and one more room. Very rarely the random rooms don't fit, so the next seed is tried.
-        while (Map.Rooms.Count < 2)
+        while (Map.Rooms.Count < MinRoomsForLevel)
         {
             Seed++;
             Map = TunnelMapGenerator.Generate(settings, Seed);
